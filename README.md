@@ -22,18 +22,6 @@ The workflow separates planning, reply triage, and reporting into three observab
 - **Observable outages:** Model restarts or timeouts are caught by `AI unavailable` and logged with timing data.
 - **Human review queue:** Finance staff inspect `payfollow_outbox` before any follow-up is sent.
 
-## Suggested Repository Layout
-
-```text
-.
-├── README.md
-├── payment-followup-case-study-v4.pdf
-├── assets/
-│   └── n8n-canvas.png
-└── workflow/
-    └── payment-followup.json   # Sanitized n8n export (no credentials, tokens, or PII)
-```
-
 ## Production Hardening Checklist
 
 1. **Idempotency & concurrency:** Add deduplication keys on reminder batches and enforce locking around `One reply at a time`.
