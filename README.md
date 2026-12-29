@@ -6,7 +6,7 @@ A shadow-mode, human-in-the-loop accounts receivable (AR) triage and reminder-st
 - **Storage tables:** `payfollow_outbox` (staged draft reminders and Monday owner digest), `payfollow_run_log` (timings, batch stats, and errors)
 - **AI guardrail:** A local model only classifies incoming replies (`Sort the reply`); invoices are **never** automatically marked as paid
 - **Case study:** [Download the 2-page PDF case study](payment_follow-up_automation.pdf)
-- **Canvas snapshot:** ![n8n Editor Canvas](./assets/n8n-canvas.png)
+- **Canvas snapshot:** ![n8n Editor Canvas](workflow_Screenshot.png)
 
 ## How It Works
 
